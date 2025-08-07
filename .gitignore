@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Audio files (converted user voice)
+*.wav
+*.mp3
+
+# Environment variables
+.env
+
+# Excel data files
+#data/*.xlsx
+
+# VS Code settings (optional)
+.vscode/
+
+# Log files
+*.log
+
+# Jupyter Notebook checkpoints (if any)
+.ipynb_checkpoints/
