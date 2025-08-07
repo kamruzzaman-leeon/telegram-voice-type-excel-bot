@@ -2,6 +2,9 @@ import os
 import tempfile
 import logging
 import pandas as pd
+import nest_asyncio
+import asyncio
+
 from telegram import Update
 from telegram.ext import (
     ApplicationBuilder,
@@ -24,7 +27,7 @@ logging.basicConfig(
     level=logging.INFO,
 )
 logger = logging.getLogger(__name__)
-
+nest_asyncio.apply()
 # Load Q&A data from Excel
 def load_qa_from_excel(path):
     df = pd.read_excel(path)
@@ -128,5 +131,4 @@ async def main():
     await app.run_polling()
 
 if __name__ == "__main__":
-    import asyncio
     asyncio.run(main())
